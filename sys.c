@@ -31,11 +31,10 @@ int main()
         printf("Enter your choice (1-5): ");
         scanf("%d", &choice);
 
-        // Read the choice, then switch
+
         switch(choice)
         {
-            // CASE 1: ADD PRODUCT
-            case 1:
+             case 1:
 
                 if(count == MAX)
                 {
@@ -62,7 +61,6 @@ int main()
 
                 break;
 
-            // CASE 2: SEARCH PRODUCT
             case 2:
 
                 if(count == 0)
@@ -74,7 +72,6 @@ int main()
                     printf("Enter Product ID to search: ");
                     scanf("%d", &id);
 
-                    // Look for the ID
                     pos = -1;
 
                     for(i = 0; i < count; i++)
@@ -106,7 +103,6 @@ int main()
 
                 break;
 
-            // CASE 3: DISPLAY ALL PRODUCTS
             case 3:
 
                 if(count == 0)
@@ -120,7 +116,6 @@ int main()
 
                     printf("--------------------------------------------------\n");
 
-                    // Print every product
                     for(i = 0; i < count; i++)
                     {
                         printf("%-8d %-20s %-12.2f %-10d\n",
@@ -131,7 +126,6 @@ int main()
 
                 break;
 
-            // CASE 4: UPDATE QUANTITY
             case 4:
 
                 if(count == 0)
@@ -143,7 +137,7 @@ int main()
                     printf("Enter Product ID to update: ");
                     scanf("%d", &id);
 
-                    // Same search loop as Case 2
+
                     pos = -1;
 
                     for(i = 0; i < count; i++)
@@ -175,13 +169,12 @@ int main()
 
                 break;
 
-            // CASE 5: EXIT
             case 5:
 
                 printf("\nExiting Program. Goodbye!\n");
                 break;
 
-            // DEFAULT CASE
+            
             default:
 
                 printf("\nInvalid choice! Enter 1 to 5.\n");
